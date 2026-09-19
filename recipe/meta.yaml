@@ -7,12 +7,12 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/robotframework-sapguilibrary-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/robotframework-sapguilibrary-{{ version }}.tar.gz
   sha256: 4b07f209f5e8bb9588b8993ad601c4bd9150635e914a0edb0c2496ca3d66373a
 
 build:
   skip: true  # [osx or linux or py<27]
-  number: 4
+  number: 5
   script: {{ PYTHON }} -m pip install . -vv
 
 requirements:
